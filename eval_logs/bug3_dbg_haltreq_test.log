@@ -1,0 +1,181 @@
+Setting platform to rtl
+RM  /home/sdas/plup_project/my_tests/dbg_haltreq_test/build
+rm -rf /home/sdas/plup_project/my_tests/dbg_haltreq_test/build
+CC  test.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/test.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c test.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/test.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/fll-v1.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/fll-v1.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/fll-v1.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/fll-v1.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/freq-domains.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/freq-domains.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/freq-domains.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/freq-domains.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/chips/pulpissimo/soc.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/chips/pulpissimo/soc.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/chips/pulpissimo/soc.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/chips/pulpissimo/soc.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/gpio.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/drivers/gpio/gpio.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/gpio.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/drivers/gpio/gpio.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/src/io_mux.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/drivers/pulpissimo/rtl_sim/io_mux/src/io_mux.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/src/io_mux.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/drivers/pulpissimo/rtl_sim/io_mux/src/io_mux.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/io.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/lib/libc/minimal/io.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/io.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/lib/libc/minimal/io.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/fprintf.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/lib/libc/minimal/fprintf.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/fprintf.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/lib/libc/minimal/fprintf.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/prf.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/lib/libc/minimal/prf.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/prf.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/lib/libc/minimal/prf.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/sprintf.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/lib/libc/minimal/sprintf.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/sprintf.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/lib/libc/minimal/sprintf.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/init.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/init.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/init.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/init.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/kernel.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/kernel.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/kernel.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/kernel.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/alloc.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/alloc.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/alloc.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/alloc.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/alloc_pool.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/alloc_pool.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/alloc_pool.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/alloc_pool.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/irq.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/irq.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/irq.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/irq.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/soc_event.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/soc_event.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/soc_event.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/soc_event.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/bench.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/bench.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/bench.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/bench.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/uart.c
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/drivers/uart.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/uart.c -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/drivers/uart.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/crt0.S
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/crt0.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/crt0.S -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/crt0.o -MMD -MP -DLANGUAGE_ASSEMBLY -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+CC  /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/irq_asm.S
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/irq_asm.o`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -c /home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel/irq_asm.S -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/irq_asm.o -MMD -MP -DLANGUAGE_ASSEMBLY -march=rv32imfc_xcorev -mno-pulp-hwloop -O2 -g -D__cv32e40p__ -U__riscv__ -UARCHI_CORE_HAS_PULPV2 -fdata-sections -ffunction-sections -include chips/pulpissimo/config.h -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include/chips/pulpissimo -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/gpio/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/drivers/pulpissimo/rtl_sim/io_mux/include  -fno-jump-tables -fno-tree-loop-distribute-patterns -D__PLATFORM__=ARCHI_PLATFORM_RTL -DCONFIG_IO_UART=0 -DCONFIG_IO_UART_BAUDRATE=115200 -DCONFIG_IO_UART_ITF=0 -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/lib/libc/minimal/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/include -I/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel 
+LD  /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/test
+mkdir -p `dirname /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/test`
+/home/sdas/plup_project/tools/pulp-gcc-2.5.0/bin/riscv32-unknown-elf-gcc -o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/test /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/test.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/fll-v1.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/freq-domains.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/chips/pulpissimo/soc.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/drivers/gpio/gpio.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/drivers/pulpissimo/rtl_sim/io_mux/src/io_mux.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/lib/libc/minimal/io.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/lib/libc/minimal/fprintf.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/lib/libc/minimal/prf.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/lib/libc/minimal/sprintf.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/init.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/kernel.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/alloc.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/alloc_pool.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/irq.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/soc_event.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/bench.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/drivers/uart.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/crt0.o /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/kernel/irq_asm.o -MMD -MP -march=rv32imfc_xcorev -mno-pulp-hwloop -nostartfiles -nostdlib -Wl,--gc-sections -L/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/kernel -Tchips/pulpissimo/link.ld -lgcc 
+ln -s /home/sdas/plup_project/pulpissimo/build/questasim/modelsim.ini /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/modelsim.ini
+ln -s /home/sdas/plup_project/pulpissimo/build/questasim/work /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/work
+ln -s /home/sdas/plup_project/pulpissimo/build/questasim/boot /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/boot
+ln -s /home/sdas/plup_project/pulpissimo/build/questasim/tcl_files /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/tcl_files
+mkdir -p /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/stdout
+mkdir -p /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/fs
+ln -s /home/sdas/plup_project/pulpissimo/build/questasim/waves /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/waves
+/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/bin/stim_utils.py --binary=/home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/test --vectors=/home/sdas/plup_project/my_tests/dbg_haltreq_test/build/vectors/stim.txt
+Created stimuli generator
+  Added binary: /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/test
+  Handling section (base: 0x1c000004, size: 0xb9)
+  Init section to 0 (base: 0x1c0000bd, size: 0x827)
+  Handling section (base: 0x1c008000, size: 0x11e8)
+  Generating to file: /home/sdas/plup_project/my_tests/dbg_haltreq_test/build/vectors/stim.txt
+/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/bin/plp_mkflash  --flash-boot-binary=/home/sdas/plup_project/my_tests/dbg_haltreq_test/build/test/test  --stimuli=/home/sdas/plup_project/my_tests/dbg_haltreq_test/build/vectors/qspi_stim.slm --flash-type=spi --qpi
+/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/bin/slm_hyper.py  --input=/home/sdas/plup_project/my_tests/dbg_haltreq_test/build/vectors/qspi_stim.slm  --output=/home/sdas/plup_project/my_tests/dbg_haltreq_test/build/vectors/hyper_stim.slm
+/home/sdas/plup_project/pulpissimo/sw/pulp-runtime/bin/slm_hyper.py:24: DeprecationWarning: 'U' mode is deprecated
+  with open(args.input_file, "rU") as fi:
+cd /home/sdas/plup_project/my_tests/dbg_haltreq_test/build && export VSIM_RUNNER_FLAGS='+ENTRY_POINT=0x1c008080 -permit_unmatched_virtual_intf -gBAUDRATE=115200 +bootmode=jtag +dbg_haltreq_test' && vsim -64 -c -do 'source /home/sdas/plup_project/pulpissimo/build/questasim/tcl_files/config/run_and_exit.tcl' -do 'source /home/sdas/plup_project/pulpissimo/build/questasim/tcl_files/run.tcl; run_and_exit;'
+Reading pref.tcl
+
+# 2025.2
+
+# source /home/sdas/plup_project/pulpissimo/build/questasim/tcl_files/config/run_and_exit.tcl
+# source /home/sdas/plup_project/pulpissimo/build/questasim/tcl_files/run.tcl
+# ** Note: (vsim-220) '/cadtools/mentor/Questa_2025.2/questasim/linux_x86_64/../modelsim.ini' is used as the ini file.
+# vsim -c -quiet vopt_tb -t ps "+nowarnTRAN" "+nowarnTSCALE" "+nowarnTFMPC" -suppress 8386 -suppress 8683 "+UVM_NO_RELNOTES" "+VSIM_PATH=/home/sdas/plup_project/sim_fix/q" -sv_lib /home/sdas/plup_project/pulpissimo/target/sim/tb/tb_lib/remote_bitbang/librbs "+ENTRY_POINT=0x1c008080" -permit_unmatched_virtual_intf "+bootmode=jtag" "+dbg_haltreq_test" -gBAUDRATE=115200 
+# Start time: 11:47:25 on Nov 27,2026
+# //  Questa Sim-64
+# //  Version 2025.2 linux_x86_64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+#  run_and_exit
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# [cv32e40p_core]: PULP_XPULP = 1, PULP_CLUSTER =           0, FPU 1, PULP_ZFINX 0, NUM_MHPMCOUNTERS           1
+# [TB  ]       0ns - Asserting hard reset
+# [SDIO_CARD] card model active at tb_pulp.i_sdio_card_model
+# [TB  ]       1ns - Using FLL
+# [TB  ]       1ns - Not using CAM SDVT
+# [TB  ]       1ns - Loading default stimuli
+# [TB  ]       1ns - Entry point is set to 0x1c008080
+# [JTAG]     701ns - Soft Reset Done
+# [JTAG]   33301ns - Bypass Test Passed
+# [JTAG]   43701ns - Tap ID: 50001db3
+# [JTAG]   43701ns - Tap ID Test PASSED
+# [TIF ]   50301ns - Init
+# [TB  ]   50301ns - Enabling clock out via jtag
+# [TB  ]   50301ns - jtag_conf_reg set to xxx
+# [TB  ]   50301ns - Releasing hard reset
+# [CORE_TRACER 992] Output filename is: trace_core_000003e0.log
+# [TB  ]   51901ns - Init PULP TAP
+# [PULP]   66001ns - WRITE32 burst @1c008080 for           4 bytes.
+# [TB  ]   66001ns - Write32 PULP TAP
+# [JTAG]  130501ns - R/W test of L2 succeeded
+# [TB  ]  176201ns - Halting the Core
+# [TB  ]  235001ns - Writing the boot address into dpc
+# [TB  ]  279101ns - Loading L2 via JTAG
+# [JTAG]  279101ns - Loading L2 with pulp tap jtag interface
+# [PULP] 1110801ns - WRITE32 burst @1c000000 for        1024 bytes.
+# [PULP] 1940901ns - WRITE32 burst @1c000400 for        1024 bytes.
+# [PULP] 2137401ns - WRITE32 burst @1c000800 for         232 bytes.
+# [PULP] 2967501ns - WRITE32 burst @1c008000 for        1024 bytes.
+# [PULP] 3797601ns - WRITE32 burst @1c008400 for        1024 bytes.
+# [PULP] 4627701ns - WRITE32 burst @1c008800 for        1024 bytes.
+# [PULP] 5457801ns - WRITE32 burst @1c008c00 for        1024 bytes.
+# [PULP] 5859101ns - WRITE32 burst @1c009000 for         488 bytes.
+# [TB  ] 5860701ns - Resuming the CORE
+# [TB  ] 6434201ns - retrying debug reg access
+# [TB  ] 6463501ns - retrying debug reg access
+# [TB  ] 6492801ns - retrying debug reg access
+# [TB  ] 6522101ns - retrying debug reg access
+# [TB  ] 6551401ns - retrying debug reg access
+# [TB  ] 6580701ns - retrying debug reg access
+# [TB  ] 6610001ns - retrying debug reg access
+# [TB  ] 6639301ns - retrying debug reg access
+# [TB  ] 6668601ns - retrying debug reg access
+# [TB  ] 6697901ns - retrying debug reg access
+# [TB  ] 6727201ns - retrying debug reg access
+# [TB  ] 6756501ns - retrying debug reg access
+# [TB  ] 6785801ns - retrying debug reg access
+# [STDOUT-CL31_PE0, 6792399ns] dbg_haltreq_test start (debug module checks run in the testbench)
+# [DBG_HALTREQ] start: a halt request must stay with its hart when another hart is selected
+# [DBG_HALTREQ] FC hart selection: dmcontrol = 0x03e00001, other hart: dmcontrol = 0x00000001
+# [DBG_HALTREQ] OK Q0: FC hart selected and running (dmstatus=0x000f0c82)
+# [DBG_HALTREQ] OK Q1: normal halt and resume of the FC hart work (dmstatus=0x000f0c82)
+# [DBG_HALTREQ] halt request line to the FC held off
+# [DBG_HALTREQ] OK Q2: haltreq = 1 written for the FC hart, request pending, hart still running (dmstatus=0x000f0c82)
+# [DBG_HALTREQ] halt request line to the FC released
+# [DBG_HALTREQ] ERROR Q3: after selecting hart 0 with haltreq = 0 the FC hart never halted (dmstatus=0x000f0c82), the halt request written for the FC was cancelled by selecting another hart
+# [DBG_HALTREQ] FC hart state at the end: dmstatus=0x000f0c82
+# [DBG_HALTREQ] SUMMARY: 4 checks, 1 error(s)
+# ** Fatal: [DBG_HALTREQ] selecting another hart cancelled the halt request of the FC hart
+#    Time: 7359001 ns  Scope: tb_pulp.run_haltreq_check File: /home/sdas/plup_project/pulpissimo/target/sim/tb/tb_pulp.sv Line: 1916
+# ** Note: $finish    : /home/sdas/plup_project/pulpissimo/target/sim/tb/tb_pulp.sv(1916)
+#    Time: 7359001 ns  Iteration: 0  Instance: /tb_pulp
+# End time: 11:48:06 on Nov 27,2026, Elapsed time: 0:00:41
+# Errors: 1, Warnings: 0
